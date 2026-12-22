@@ -47,12 +47,11 @@
     .seo-about summary { cursor: pointer; color: var(--ink); margin-bottom: 6px; }
     .seo-about p { margin: 0 0 6px; max-width: 110ch; }
     .seo-about a { color: var(--accent); }
+    /* Dark only, like the other tech sites (the light theme was removed in December 2026). */
     :root {
-      --bg: #f4efe4; --panel: #fbf8f1; --ink: #231d14; --muted: #7a6d58; --line: #d9cfbc;
-      --accent: #5b3a8c; --accent-soft: #e9e0f4; --edge: #8f8269; --veil: rgba(251, 248, 241, 0.84);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #17140f; --panel: #201c16; --ink: #eee5d3; --muted: #a1937b; --line: #3a3228; --accent: #b79be0; --accent-soft: #2b2338; --edge: #8c7f69; --veil: rgba(26, 22, 17, 0.80); }
+      color-scheme: dark;
+      --bg: #17140f; --panel: #201c16; --ink: #eee5d3; --muted: #a1937b; --line: #3a3228;
+      --accent: #b79be0; --accent-soft: #2b2338; --edge: #8c7f69; --veil: rgba(26, 22, 17, 0.80);
     }
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 Georgia, "Times New Roman", serif; }
